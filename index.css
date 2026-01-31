@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single&family=Bungee+Spice&display=swap');
+h1{text-align:center;  font-family: "Bitcount Prop Single", system-ui;}
+img{width:60px;height:50px;}
+table{
+    width:100%;
+    font-family: "Bungee Spice", sans-serif;
+
+}
+th{
+    width:50%
+}
+a{color:white;text-decoration:none;font-family: "Bungee Spice", sans-serif;
+}
+body{background-image:url(https://blog.bib.com/hubfs/7-1-20_nfl_logo_jpg.jpg);background-repeat:no-repeat;background-size:cover;}
+td{background-color:rgba(0, 0, 0,.8);}
